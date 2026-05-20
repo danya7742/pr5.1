@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>завдання 1</title>
+    <style>
+        table { border-collapse: collapse; width: 100%; border-radius: 0; }
+        td { border: 1px dashed black; padding: 10px; border-radius: 0; text-align: center; }
+        img { border-radius: 0; }
+    </style>
+</head>
+<body>
+    <script>
+        // запит особистих даних
+        let name = prompt('введіть ім\'я', '');
+        let position = prompt('введіть професію', '');
+        let phone = prompt('введіть телефон', '');
+
+        // шаблон однієї візитки
+        let visitcard = '<table style="width:100%; border:0;">' +
+            '<tr>' +
+            '<td style="text-align:center; vertical-align:middle; border:none;">' +
+            '<img src="images/visit_card.gif" alt="logo">' +
+            '</td>' +
+            '<td style="text-align:center; border:none;">' +
+            '<b>' + name + '</b><br>' +
+            '<i>' + position + '</i><br>' +
+            '<font color="blue">' + phone + '</font>' +
+            '</td>' +
+            '</tr>' +
+            '</table>';
+
+        // генерація таблиці 12х3
+        document.write('<table>');
+        for(let y = 0; y < 12; y++) {
+            document.write('<tr>');
+            for(let x = 0; x < 3; x++) {
+                document.write('<td>' + visitcard + '</td>');
+            }
+            document.write('</tr>');
+        }
+        document.write('</table>');
+    </script>
+</body>
+</html>
